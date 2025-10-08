@@ -34,7 +34,7 @@ export default defineConfig({
       testMatch: 'ui/**/*.spec.js',
       use: {
         ...devices['Desktop Chrome'],
-        baseURL: 'http://localhost:5173/', // Ajusta al puerto de tu frontend
+        baseURL: 'http://localhost:5173/', 
       },
     },
     {
@@ -42,7 +42,7 @@ export default defineConfig({
       testMatch: 'ui/**/*.spec.js',
       use: {
         ...devices['iPhone 12'],
-        baseURL: 'http://localhost:5173/', // Ajusta al puerto de tu frontend
+        baseURL: 'http://localhost:5173/', 
       },
     },
   ],
